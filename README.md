@@ -22,10 +22,10 @@ pip install -r requirements.txt
 ### 4. Configure credentials
 Edit the `.env` file and add your IBM watsonx credentials:
 ```
-WATSONX_URL=https://us-south.ml.cloud.ibm.com
-WATSONX_APIKEY=zzmKw41sE5uboG6DCrW5_CMV90WIQIjIUnOIJS3rWUGS
-WATSONX_PROJECT_ID=ee31d090-0317-46b5-9231-29836e553412
-WATSONX_MODEL_ID=watsonx/ibm/granite-13b-chat-v2
+WATSONX_URL=YOUR_WATSONX_URL
+WATSONX_APIKEY=YOUR_WATSONX_APIKEY
+WATSONX_PROJECT_ID=YOUR_WATSONX_PROJECT_ID
+WATSONX_MODEL_ID=YOUR_WATSONX_MODEL_ID
 ```
 
 ### 5. Run the project
